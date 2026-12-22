@@ -1,0 +1,6 @@
+Report_Week,Ticker,Company,Trading_Days,Weekly_Low_PKR,Weekly_High_PKR,Avg_Close_PKR,Avg_Close_USD,Avg_Daily_Return_Pct,Total_Weekly_Volume,USD_PKR_Rate
+2026-12-22,OGDC,Oil & Gas Development Co.,5,279.1,292.5,282.94,1.02,-0.12,9968397,278.5
+2026-12-22,HUBC,Hub Power Company,5,205.16,212.24,209.14,0.75,-0.25,7652922,278.5
+2026-12-22,SYS,Systems Limited,5,112.4,120.24,117.66,0.42,-0.36,4601824,278.5
+2026-12-22,LUCK,Lucky Cement Limited,5,408.1,425.0,414.32,1.49,-0.35,2807517,278.5
+2026-12-22,MEBL,Meezan Bank Limited,5,533.0,544.99,539.74,1.94,-0.03,2411362,278.5
