@@ -1,0 +1,35 @@
+name: Weekly PSX Financial Pipeline
+
+on:
+  schedule:
+    - cron: '0 9 * * 1'
+  workflow_dispatch:
+
+jobs:
+  run-notebook:
+    runs-on: ubuntu-lastest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+     
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - name: Install Dependencies
+        run: pip install -r requirements.txt
+
+      - name: Execute Jupyter Notebook
+        run: jupyter nbconvert --to notebook --execute --inplace Quest1-PSX_Weekly_Pipeline.ipynb
+
+      - name: Commit & Push Updated Data
+        run: |
+          git config --local user.email "github-actions[bot]@https://github.com"
+          git config --local user.name "github-actions[bot]"
+          git add .
+          git commit -m "chore: automated weekly PSX financial update" || exit 0
+          git push
+        
